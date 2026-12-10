@@ -440,10 +440,10 @@
     <div class="container nav-container">
       <a href="/" class="site-title" onclick="switchTab('home', event)">Avi Aiken Fernandez</a>
       <nav class="nav-links">
-        <a href="/" class="nav-tab active" data-tab="home" onclick="switchTab('home', event)">Home</a>
+        <a href="#home" class="nav-tab active" data-tab="home" onclick="switchTab('home', event)">Home</a>
         <a href="#about" class="nav-tab" data-tab="about" onclick="switchTab('about', event)">About</a>
-        <a href="#law-policy" class="nav-tab" data-tab="law-policy" onclick="switchTab('Law & Policy', event)">Law & Policy</a>
-        <a href="#publications-frameworks" class="nav-tab" data-tab="publications-frameworks" onclick="switchTab('Publications & Frameworks', event)">Publications & Frameworks</a>
+        <a href="#law-policy" class="nav-tab" data-tab="law-policy" onclick="switchTab('law-policy', event)">Law & Policy</a>
+        <a href="#publications-frameworks" class="nav-tab" data-tab="publications-frameworks" onclick="switchTab('publications-frameworks', event)">Publications & Frameworks</a>
       </nav>
     </div>
   </header>
@@ -709,7 +709,7 @@
 
     <!-- FOOTER -->
     <footer class="site-footer">
-      <div>© <span id="current-year">2026</span> Avi Aiken Fernandez. All rights reserved. &nbsp;|&nbsp; <a href="/press">Press and Media</a></div>
+      <div>© <span id="current-year">2026</span> Avi Aiken Fernandez. All rights reserved. &nbsp;|&nbsp; <a href="/press">Press and Media</a></div> |&nbsp; <a href="/community">Community Involvement</a></div>
     </footer>
 
   </main>
@@ -754,9 +754,8 @@
       });
 
       const categoryTitles = {
-        'contributions': 'Contributions',
-        'podcasts-videos': 'Podcasts & Videos',
-        'books': 'Books'
+        'law-policy': 'Law & Policy',
+        'publications-frameworks': 'Publications & Frameworks',
       };
 
       if (tabName === 'home') {
@@ -788,7 +787,7 @@
         portfolioSection.style.display = 'none';
 
       } else {
-        // CATEGORY TABS (Contributions, Podcasts/Videos, Books):
+        // CATEGORY TABS (Law & Policy, Publications & Frameworks):
         // Hide top photo/bio section completely and show matching work items cleanly
         heroSection.style.display = 'none';
         aboutTitle.style.display = 'none';
