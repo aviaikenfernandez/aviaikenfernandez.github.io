@@ -709,7 +709,7 @@
 
     <!-- FOOTER -->
     <footer class="site-footer">
-      <div>© <span id="current-year">2026</span> Avi Aiken Fernandez. All rights reserved. &nbsp;|&nbsp; <a href="/press">Press and Media</a></div> |&nbsp; <a href="/community">Community Involvement</a></div>
+      <div>© <span id="current-year">2026</span> Avi Aiken Fernandez. All rights reserved. &nbsp;|&nbsp; <a href="/press">Press and Media</a></div>|&nbsp; <a href="/community">Community Involvement</a></div>
     </footer>
 
   </main>
@@ -815,7 +815,7 @@
       document.getElementById('current-year').textContent = new Date().getFullYear();
 
       const initialHash = window.location.hash.replace('#', '').toLowerCase();
-      const validTabs = ['home', 'about', 'contributions', 'podcasts-videos', 'books'];
+      const validTabs = ['home', 'about', 'law-policy', 'publications-frameworks'];
 
       if (validTabs.includes(initialHash)) {
         applyFilter(initialHash);
@@ -827,7 +827,7 @@
     // Support browser back/forward buttons
     window.addEventListener('popstate', () => {
       const currentHash = window.location.hash.replace('#', '').toLowerCase();
-      const validTabs = ['home', 'about', 'contributions', 'podcasts-videos', 'books'];
+      const validTabs = ['home', 'about', 'law-policy', 'publications-frameworks'];
 
       if (validTabs.includes(currentHash)) {
         applyFilter(currentHash);
